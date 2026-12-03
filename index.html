@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101b35">
+<title>8Г | Ангийн удирдлагын систем</title>
+<style>
+:root{--navy:#101b35;--navy2:#1b2b50;--blue:#4169e1;--sky:#eaf1ff;--ink:#18233b;--muted:#71809b;--bg:#f4f6fb;--card:#fff;--line:#e7ebf3;--green:#159b72;--greenbg:#e6f7f0;--amber:#d58b18;--amberbg:#fff5df;--red:#d84d5b;--redbg:#fff0f1;--purple:#8063c9;--shadow:0 12px 32px rgba(25,42,80,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",system-ui,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer}.topbar{height:68px;background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(18px,calc((100vw - 1120px)/2));position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #101b3520}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.3px;cursor:pointer}.brandmark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#6f95ff,#3f62d4);display:grid;place-items:center;font-size:20px}.brand small{display:block;color:#aebde0;font-size:10px;letter-spacing:1.8px;font-weight:700}.datepill{font-size:12px;color:#dbe5ff;background:#ffffff12;border:1px solid #ffffff20;border-radius:30px;padding:8px 12px}.wrap{width:min(1120px,100%);margin:auto;padding:24px 20px 100px}.login-wrap{min-height:calc(100vh - 68px);display:grid;place-items:center;padding:24px}.login-card{width:min(430px,100%);background:white;border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:var(--shadow)}.login-logo{text-align:center;margin-bottom:24px}.login-logo .emblem{width:64px;height:64px;margin:auto auto 14px;border-radius:20px;background:var(--sky);display:grid;place-items:center;font-size:30px}.login-logo h1{font-size:25px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;line-height:1.5}.role-list{display:grid;gap:10px;margin-top:22px}.role-btn{display:flex;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;color:var(--ink);font-weight:700;text-align:left}.role-btn:hover{border-color:#a9bcf5;background:#f9fbff}.role-btn span:first-child{display:flex;align-items:center;gap:12px}.role-ico{width:36px;height:36px;border-radius:11px;background:#f0f4ff;display:grid;place-items:center;font-size:18px}.field{margin:14px 0}.field label{display:block;font-size:12px;font-weight:750;color:#52617d;margin-bottom:7px}.field input,.field select,.field textarea,.search{width:100%;padding:12px 13px;border:1px solid #dce2ed;border-radius:11px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus,.search:focus{border-color:#7593ed;box-shadow:0 0 0 3px #4169e11a}.btn{border:0;border-radius:11px;background:var(--blue);color:white;padding:11px 15px;font-weight:750;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn:hover{filter:brightness(.96)}.btn.soft{background:#eef2fb;color:#344463}.btn.green{background:var(--green)}.btn.red{background:var(--red)}.btn.amber{background:var(--amber)}.btn.small{padding:7px 10px;font-size:12px;border-radius:9px}.btn.block{width:100%}.back{background:none;border:0;color:var(--muted);font-weight:700;padding:10px}.error{display:none;padding:10px;border-radius:10px;background:var(--redbg);color:var(--red);font-size:12px;margin:12px 0}.welcome{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.welcome h2{margin:0 0 5px;font-size:24px}.welcome p{margin:0;color:var(--muted);font-size:13px}.badge{display:inline-flex;padding:5px 9px;border-radius:30px;font-size:10px;font-weight:850;letter-spacing:.5px;background:#eef2ff;color:#405cc0;margin-top:8px}.badge.admin{background:#ffeded;color:#bd3d4b}.badge.teacher{background:#e9f1ff;color:#3562c8}.badge.leader{background:#fff3dd;color:#a86b08}.badge.student{background:#e7f7ef;color:#16815e}.section-title{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:22px 0 14px}.section-title h2{font-size:19px;margin:0}.section-title p{font-size:12px;color:var(--muted);margin:5px 0 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:15px}.stat .slabel{font-size:11px;color:var(--muted);font-weight:700}.stat strong{display:block;font-size:25px;margin:6px 0 2px}.stat small{font-size:10px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.tile{background:white;border:1px solid var(--line);border-radius:17px;padding:17px;min-height:130px;text-align:left;transition:.18s;box-shadow:0 3px 12px #18233b05}.tile:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#c7d4f7}.tile .ico{width:39px;height:39px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:20px;margin-bottom:12px}.tile h3{font-size:13px;margin:0 0 5px}.tile p{font-size:11px;color:var(--muted);margin:0;line-height:1.45}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:15px;box-shadow:0 3px 12px #18233b05}.panel h3{font-size:16px;margin:0 0 14px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:13px}.toolbar .search{flex:1;min-width:170px}.rowitem{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.rowitem:last-child{border-bottom:0}.person{font-size:13px;font-weight:750}.muted{font-size:11px;color:var(--muted);margin-top:4px}.actions{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}.chip{border:1px solid var(--line);background:#f8faff;color:#586781;border-radius:9px;padding:7px 9px;font-size:11px;font-weight:750}.chip.on{background:var(--greenbg);border-color:#b8e8d5;color:#147d5d}.chip.late{background:var(--amberbg);border-color:#f2d99f;color:#9c650d}.chip.absent{background:var(--redbg);border-color:#f3c4c9;color:#bd3d4b}.chip.leave{background:#f0edff;border-color:#d9d0ff;color:#6b53b2}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:620px;font-size:12px}th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:#71809b;background:#f8faff}td{color:#35435e}.notice{padding:12px 14px;border-radius:12px;background:#f5f8ff;color:#425578;font-size:12px;line-height:1.55;margin:10px 0}.empty{color:var(--muted);font-size:13px;padding:18px 0;text-align:center}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.formgrid .field{margin:5px 0}.bottom{position:fixed;bottom:0;left:0;right:0;z-index:12;background:#fff;border-top:1px solid var(--line);display:none;justify-content:space-around;padding:8px 4px max(8px,env(safe-area-inset-bottom))}.navbtn{border:0;background:none;color:#8290a8;font-size:10px;font-weight:750;display:grid;gap:3px;justify-items:center;min-width:55px}.navbtn b{font-size:18px}.navbtn.active{color:var(--blue)}.page{display:none}.page.active{display:block}.hide{display:none!important}.footer-note{text-align:center;color:#9aa5b8;font-size:10px;margin-top:22px}
+@media(max-width:760px){.wrap{padding:18px 14px 100px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{min-height:118px;padding:14px}.stats{grid-template-columns:repeat(2,1fr)}.welcome h2{font-size:20px}.panel{padding:16px}.datepill{font-size:10px;padding:7px 9px}.formgrid{grid-template-columns:1fr}.actions{justify-content:flex-start}.rowitem{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions .chip{flex:1}.topbar{height:62px;padding:0 14px}}
+@media print{.topbar,.bottom,.no-print,.welcome{display:none!important}.wrap{padding:0;width:100%}.panel{box-shadow:none;border:0}.page{display:none!important}.page.active{display:block!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="brand" id="brand" onclick="logoTap()"><div class="brandmark">🎓</div><div>8Г <small>CLASS MANAGEMENT</small></div></div>
+ <div class="datepill" id="datePill">📅 --</div>
+</header>
+<section id="loginScreen" class="login-wrap">
+ <div class="login-card">
+  <div class="login-logo"><div class="emblem">🏫</div><h1 id="loginHeading">8Г ангийн систем</h1><div class="sub" id="loginSub">Нэвтрэх эрхээ сонгоно уу</div></div>
+  <div id="roleChoices" class="role-list">
+   <button class="role-btn" onclick="chooseRole('student')"><span><i class="role-ico">🧑‍🎓</i> Сурагч</span>›</button>
+   <button class="role-btn" onclick="chooseRole('leader')"><span><i class="role-ico">⭐</i> Ангийн дарга</span>›</button>
+   <button class="role-btn" onclick="chooseRole('teacher')"><span><i class="role-ico">👩‍🏫</i> Багш</span>›</button>
+  </div>
+  <form id="loginForm" class="hide" onsubmit="login(event)">
+   <div id="loginError" class="error">Нэвтрэх мэдээлэл буруу байна.</div>
+   <div class="field"><label>И-мэйл хаяг</label><input id="email" type="email" required autocomplete="username" placeholder="name@example.com"></div>
+   <div class="field"><label>Нууц үг</label><input id="password" type="password" required autocomplete="current-password" placeholder="Нууц үгээ оруулна уу"></div>
+   <button class="btn block" type="submit">Нэвтрэх →</button><button class="back" type="button" onclick="backRoles()">← Буцах</button>
+  </form>
+  <div class="footer-note">2026–2027 · Нийслэлийн ЕБ-ын 2-р сургууль</div>
+ </div>
+</section>
+<main id="app" class="wrap hide">
+ <div class="welcome"><div><h2 id="welcomeTitle">Сайн байна уу!</h2><p>Нийслэлийн ЕБ-ын 2-р сургууль · II ээлж</p><span id="roleBadge" class="badge">СУРАГЧ</span><span id="syncBadge" class="badge" style="margin-left:6px;background:#fff5df;color:#9c650d">☁ Холбогдож байна</span></div><button class="btn soft small" onclick="logout()">Гарах ↗</button></div>
+ <section id="page-home" class="page active">
+  <div class="stats" id="homeStats"></div>
+  <div class="section-title"><div><h2>Ангийн самбар</h2><p>Бүртгэл, мэдээлэл, өдөр тутмын хяналт</p></div></div>
+  <div class="grid" id="menuGrid"></div>
+  <div class="panel" style="margin-top:16px"><h3>📌 Сүүлийн зарлал</h3><div id="homeNews"></div></div>
+ </section>
+ <section id="page-students" class="page"><div class="panel"><div class="section-title"><div><h2 id="studentsTitle">👥 Сурагчид</h2><p>8Г ангийн сурагчдын бүртгэл</p></div></div><div id="studentsContent"></div></div></section>
+ <section id="page-attendance" class="page"><div class="panel"><div class="section-title"><div><h2>✅ Ирцийн бүртгэл</h2><p id="attendanceDate"></p></div><button class="btn soft small no-print" onclick="resetAttendance()">Бүгд ирсэн</button></div><div id="attendanceStats" class="stats"></div><div id="attendanceContent"></div></div></section>
+ <section id="page-uniform" class="page"><div class="panel"><h3>👔 Дүрэмт хувцасны хяналт</h3><div class="notice">Өмд, цамц, гутал болон гадуур хувцасны мэдээллийг өдөр бүр тэмдэглэнэ.</div><div id="uniformContent"></div></div></section>
+ <section id="page-phone" class="page"><div class="panel"><h3>📱 Утас хураалт</h3><div class="notice">Хураасан болон буцаасан цагийг тэмдэглэж, шаардлагатай бол тайлбар нэмнэ.</div><div id="phoneContent"></div></div></section>
+ <section id="page-homework" class="page"><div class="panel"><h3>📚 Гэрийн даалгавар</h3><div id="homeworkForm"></div><div id="homeworkContent"></div></div></section>
+ <section id="page-news" class="page"><div class="panel"><h3>📢 Ангийн зарлал</h3><div id="newsForm"></div><div id="newsContent"></div></div></section>
+ <section id="page-diary" class="page"><div class="panel"><h3>📝 Өдрийн тэмдэглэл</h3><div id="diaryForm"></div><div id="diaryContent"></div></div></section>
+ <section id="page-issues" class="page"><div class="panel"><h3>⚠️ Асуудал ба шийдвэрлэлт</h3><div id="issuesForm"></div><div id="issuesContent"></div></div></section>
+ <section id="page-events" class="page"><div class="panel"><h3>🗓️ Арга хэмжээний төлөвлөгөө</h3><div id="eventsForm"></div><div id="eventsContent"></div></div></section>
+ <section id="page-success" class="page"><div class="panel"><h3>🏆 Сурагчдын амжилт</h3><div id="successForm"></div><div id="successContent"></div></div></section>
+ <section id="page-clean" class="page"><div class="panel"><h3>🧹 Цэвэрлэгээ, жижүүр</h3><div id="cleanForm"></div><div id="cleanContent"></div></div></section>
+ <section id="page-report" class="page"><div class="panel"><div class="section-title"><div><h2>📊 Нэгдсэн тайлан</h2><p>Сарын бүртгэлийн нэгтгэл</p></div></div><div class="toolbar no-print"><input type="month" id="reportMonth" class="search" style="max-width:190px"><button class="btn small" onclick="renderReport()">Шүүх</button><button class="btn green small" onclick="exportReport()">Excel / CSV</button><button class="btn soft small" onclick="window.print()">PDF хэвлэх</button></div><div id="reportContent"></div></div></section>
+ <section id="page-schedule" class="page"><div class="panel"><div class="section-title"><div><h2>📅 Хичээлийн хуваарь</h2><p>Долоо хоногийн хуваарь</p></div><button id="scheduleEditBtn" class="btn small no-print" onclick="toggleScheduleEdit()">✏️ Засах</button></div><div id="scheduleContent"></div></div></section>
+ <section id="page-info" class="page"><div class="panel"><h3>ℹ️ Ангийн мэдээлэл</h3><div class="notice"><b>Сургууль:</b> Нийслэлийн ЕБ-ын 2-р сургууль (II ээлж)<br><b>Анги:</b> 8Г<br><b>Сурагч:</b> 44<br><b>Багш:</b> Хүрэлмаа<br><b>Ангийн дарга:</b> Билгүүн, Амин-Эрдэнэ</div></div></section>
+ <section id="page-approval" class="page"><div class="panel"><h3>🛡️ Батлуулах хүсэлтүүд</h3><div class="notice">Ангийн даргын оруулсан зарлал, тэмдэглэл багшийн зөвшөөрөл авсны дараа сурагчдад нийтлэгдэнэ.</div><div id="approvalContent"></div></div></section>
+ <section id="page-admin" class="page"><div class="panel"><h3>⚙️ Админ удирдлага</h3><div class="notice">Энэ хувилбарын нэвтрэлт нь туршилтын зориулалттай. Бодит олон төхөөрөмжийн хэрэглээнд сервер, хэрэглэгчийн баталгаажуулалт шаардлагатай.</div><div class="toolbar"><button class="btn soft small" onclick="exportBackup()">Өгөгдөл нөөцлөх</button><button class="btn red small" onclick="clearAllData()">Бүх бүртгэл цэвэрлэх</button></div><div id="adminContent"></div></div></section>
+</main>
+<nav id="bottomNav" class="bottom">
+ <button class="navbtn active" onclick="go('home',this)"><b>⌂</b>Нүүр</button>
+ <button class="navbtn" onclick="go('attendance',this)"><b>✓</b>Ирц</button>
+ <button class="navbtn" onclick="go('schedule',this)"><b>▦</b>Хуваарь</button>
+ <button class="navbtn" onclick="go('report',this)"><b>▤</b>Тайлан</button>
+</nav>
+<script>
+const STUDENTS=["Анужин","Ананд","Анарчулуун","Амирлан","Амин-Эрдэнэ.Б","Амин-Эрдэнэ.О","Билгүүн","Есүй","Золжаргал","Маралгоо","Мишээл","Мөнхгэрэл","Мөнхзул","Мөнх-Оргил","Мөнххүслэн","Намуун","Нандинсондор","Санчир-Эрдэнэ","Сэлэнгэ","Сор-Үжин","Сүхбат","Сэдэдрагчаа","Тэргэлболд","Тэнүүн","Тэмүүлэн","Түвшинболд","Түвшинбилэг","Түвшинбаяр","Ууган-Эрдэнэ","Урангоо","Уран-Үжин","Үжин","Ханхүсүй","Хүслэн","Цэцэнбилэг","Чингүүн","Энхнаран","Энхдөлгөөн","Энхжин","Энхмөрөн","Эрхэмбилэг","Эрхэмбаяр","Эрхэс.М","Эрхэс.С"];
+const MENU=[["students","👥","Сурагчид","Сурагчдын мэдээлэл"],["attendance","✅","Ирц","Өдөр тутмын ирц"],["uniform","👔","Дүрэмт хувцас","Өмд, цамц, гутлын хяналт"],["phone","📱","Утас хураалт","Хураасан, буцаасан цаг"],["homework","📚","Даалгавар","Гэрийн даалгавар"],["news","📢","Зарлал","Ангийн мэдээлэл"],["diary","📝","Өдрийн тэмдэглэл","Өдрийн үйл ажиллагаа"],["issues","⚠️","Асуудал","Шийдвэрлэлт"],["events","🗓️","Арга хэмжээ","Төлөвлөгөө"],["success","🏆","Амжилт","Сурагчдын амжилт"],["clean","🧹","Цэвэрлэгээ","Жижүүрийн хуваарь"],["report","📊","Тайлан","Сарын нэгтгэл"],["schedule","📅","Хуваарь","Хичээлийн цаг"],["info","ℹ️","Мэдээлэл","8Г ангийн мэдээлэл"]];
+const $=id=>document.getElementById(id), today=()=>new Date().toISOString().slice(0,10), monthNow=()=>today().slice(0,7);
+let role="",user="",hiddenTaps=0,hiddenTimer=null,scheduleEditing=false;
+const isStaff=()=>["admin","teacher","leader"].includes(role),isTeacher=()=>["admin","teacher"].includes(role),canManage=()=>isStaff();
+function db(){try{return JSON.parse(localStorage.getItem("class8g_v2")||"{}")}catch(e){return {}}}
+function save(d){localStorage.setItem("class8g_v2",JSON.stringify(d));if(window.firebaseCurrentUser&&window.firebaseSaveClassData&&window.firebaseSyncReady&&role!=="student"){window.firebaseSaveClassData(d).catch(e=>{console.error(e);alert("Firebase-д хадгалахад алдаа гарлаа. Firestore Rules болон интернетээ шалгана уу.")})}}
+function init(){let d=db();["attendance","uniform","phones"].forEach(k=>d[k]??={});["homework","news","diary","issues","events","success","clean"].forEach(k=>d[k]??=[]);d.schedule??={times:["11:45–12:25","12:30–13:10","13:15–13:55","14:05–14:45","14:50–15:30","15:40–16:20","16:25–17:05"],days:{"Даваа":["Математик","Монгол хэл","Англи хэл","Биеийн тамир","Физик","Түүх",""],"Мягмар":["Физик","Биологи","Түүх","Мэдээлэл зүй","Хими","Газарзүй",""],"Лхагва":["Хими","Газарзүй","Уран зохиол","Англи хэл","Математик","Монгол бичиг",""],"Пүрэв":["Математик","Нийгэм судлал","Технологи","Биеийн тамир","Англи хэл","Дүрслэх урлаг",""],"Баасан":["Монгол бичиг","Физик","Иргэний ёс зүй","Биологи","Ангийн цаг","",""]}};if(!d.attendance[today()]){d.attendance[today()]={};STUDENTS.forEach(s=>d.attendance[today()][s]={status:"Ирсэн",min:0,reason:""})}save(d)}
+$("datePill").textContent="📅 "+today();
+function logoTap(){hiddenTaps++;clearTimeout(hiddenTimer);hiddenTimer=setTimeout(()=>hiddenTaps=0,2200);if(hiddenTaps>=5){hiddenTaps=0;chooseRole("admin")}}
+function chooseRole(r){role=r;$("roleChoices").classList.add("hide");$("loginForm").classList.remove("hide");$("loginError").style.display="none";$("email").value="";$("password").value="";$("loginHeading").textContent={student:"Сурагчийн нэвтрэх",leader:"Ангийн даргын нэвтрэх",teacher:"Багшийн нэвтрэх",admin:"Админы нэвтрэх"}[r]||"Нэвтрэх";$("email").focus()}
+function backRoles(){$("loginForm").classList.add("hide");$("roleChoices").classList.remove("hide");$("loginHeading").textContent="8Г ангийн систем"}
+async function login(e){
+ e.preventDefault();$("loginError").style.display="none";
+ try{
+  await window.firebaseReady;
+  const cred=await window.firebaseSignIn($("email").value.trim(),$("password").value);
+  const profile=await window.firebaseGetProfile(cred.user.uid);
+  if(!profile||!profile.role){await window.firebaseSignOut();throw new Error("Эрхийн тохиргоо олдсонгүй. Firebase Firestore-ийн users цуглуулгад таны UID-аар эрх үүсгэнэ үү.")}
+  if(profile.role!==role){await window.firebaseSignOut();throw new Error("Сонгосон нэвтрэх төрөл таны бүртгэлийн эрхтэй таарахгүй байна.")}
+  if(profile.approved!==true){await window.firebaseSignOut();throw new Error("Таны бүртгэл багшийн баталгаажуулалтыг хүлээж байна. Баталгаажсаны дараа нэвтэрнэ үү.")}
+  user=profile.name||cred.user.email; scheduleEditing=false;
+  $("loginScreen").classList.add("hide");$("app").classList.remove("hide");$("bottomNav").style.display="flex";
+  $("welcomeTitle").textContent=role==="admin"?"Админ удирдлагын хэсэг":`Сайн байна уу, ${user}!`;
+  $("roleBadge").textContent={student:"СУРАГЧ",leader:"АНГИЙН ДАРГА",teacher:"БАГШ",admin:"АДМИН"}[role];$("roleBadge").className="badge "+role;
+  init();buildMenu();renderAll();go("home");window.startClassDataSync();
+ }catch(err){$("loginError").textContent=err.message||"Нэвтрэхэд алдаа гарлаа.";$("loginError").style.display="block"}
+}
+function logout(){window.firebaseSignOut?.();scheduleEditing=false;role="";user="";$("app").classList.add("hide");$("loginScreen").classList.remove("hide");$("bottomNav").style.display="none";backRoles()}
+function buildMenu(){let items=MENU.filter(x=>role!=="student"||!["approval"].includes(x[0]));if(isTeacher())items.push(["approval","🛡️","Батлуулах","Хүсэлтүүд"]);if(role==="admin")items.push(["admin","⚙️","Админ","Системийн тохиргоо"]);$("menuGrid").innerHTML=items.map(x=>`<button class="tile" onclick="go('${x[0]}')"><span class="ico">${x[1]}</span><h3>${x[2]}</h3><p>${x[3]}</p></button>`).join("")}
+function go(id,el){document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));let p=$("page-"+id);if(!p)return;p.classList.add("active");document.querySelectorAll(".navbtn").forEach(x=>x.classList.remove("active"));if(el)el.classList.add("active");else{let map={home:0,attendance:1,schedule:2,report:3};let n=map[id];if(n!==undefined)$("bottomNav").children[n].classList.add("active")}renderPage(id);window.scrollTo({top:0,behavior:"smooth"})}
+function renderAll(){renderHome();MENU.forEach(x=>renderPage(x[0]));if(isTeacher())renderPage("approval");if(role==="admin")renderPage("admin")}
+function renderPage(id){let fn={students:renderStudents,attendance:renderAttendance,uniform:renderUniform,phone:renderPhones,homework:()=>renderList("homework"),news:renderNews,diary:()=>renderList("diary"),issues:()=>renderList("issues"),events:()=>renderList("events"),success:()=>renderList("success"),clean:()=>renderList("clean"),report:renderReport,schedule:renderSchedule,approval:renderApproval,admin:renderAdmin}[id];if(fn)fn()}
+function renderHome(){let d=db(),day=d.attendance[today()]||{},counts={"Ирсэн":0,"Хоцорсон":0,"Тасалсан":0,"Чөлөөтэй":0,"Өвчтэй":0};STUDENTS.forEach(s=>{let v=day[s]?.status||"Ирсэн";counts[v]=(counts[v]||0)+1});$("homeStats").innerHTML=[["Нийт сурагч",44,"👥"],["Ирсэн",counts["Ирсэн"],"✅"],["Хоцорсон",counts["Хоцорсон"],"⏰"],["Тасалсан",counts["Тасалсан"],"—"]].map(x=>`<div class="stat"><div class="slabel">${x[2]} ${x[0]}</div><strong>${x[1]}</strong><small>Өнөөдрийн бүртгэл</small></div>`).join("");let news=(d.news||[]).filter(n=>n.approved||isTeacher()).slice(0,3);$("homeNews").innerHTML=news.length?news.map(n=>`<div class="rowitem"><div><div class="person">${esc(n.title)}</div><div class="muted">${esc(n.body)} · ${n.date}</div></div></div>`).join(""):`<div class="empty">Одоогоор зарлал алга.</div>`}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderStudents(){$("studentsTitle").textContent=role==="student"?"👤 Миний мэдээлэл":"👥 8Г ангийн 44 сурагч";let list=role==="student"?[user]:STUDENTS;$("studentsContent").innerHTML=list.map((s,i)=>`<div class="rowitem"><div><div class="person">${role==="student"?"№ "+(STUDENTS.indexOf(s)+1):(i+1)+". "+esc(s)}</div><div class="muted">8Г анги · Хүрэлмаа багш</div></div></div>`).join("")}
+function attendanceFor(s){let d=db();return d.attendance[today()]?.[s]||{status:"Ирсэн",min:0,reason:""}}
+function setAttendance(s,st){if(!canManage())return;let d=db(),v={status:st,min:0,reason:""};if(st==="Хоцорсон"){let n=prompt(s+" хэдэн минут хоцорсон бэ?","5");if(n===null)return;let mins=parseInt(n,10);if(!Number.isFinite(mins)||mins<1){alert("Хоцорсон минутыг 1-ээс дээш тоогоор оруулна уу.");return}v.min=Math.min(mins,600);let why=prompt("Хоцорсон шалтгаан:","");if(why===null)return;v.reason=why.trim()}if(st==="Чөлөөтэй"||st==="Өвчтэй"){let n=prompt("Тайлбар (заавал биш):","");if(n===null)return;v.reason=n.trim()}d.attendance[today()]??={};d.attendance[today()][s]=v;save(d);renderAttendance();renderHome()}
+function renderAttendance(){let d=db(),day=d.attendance[today()]||{};$("attendanceDate").textContent=today();let counts={"Ирсэн":0,"Хоцорсон":0,"Тасалсан":0,"Чөлөөтэй":0,"Өвчтэй":0};STUDENTS.forEach(s=>counts[day[s]?.status||"Ирсэн"]++);$("attendanceStats").innerHTML=Object.entries(counts).slice(0,4).map(([k,v])=>`<div class="stat"><div class="slabel">${k}</div><strong>${v}</strong></div>`).join("");let list=role==="student"?[user]:STUDENTS;$("attendanceContent").innerHTML=list.map((s,i)=>{let r=day[s]||{status:"Ирсэн"};return `<div class="rowitem"><div><div class="person">${role==="student"?"":(i+1)+". "}${esc(s)}</div><div class="muted">${r.status==="Хоцорсон"?"Хоцорсон: "+r.min+" минут"+(r.reason?" · Шалтгаан: "+esc(r.reason):""):esc(r.reason||"Өдрийн ирц")}</div></div><div class="actions">${canManage()?["Ирсэн","Хоцорсон","Тасалсан","Чөлөөтэй","Өвчтэй"].map(st=>`<button class="chip ${r.status===st?(st==="Ирсэн"?"on":st==="Хоцорсон"?"late":st==="Тасалсан"?"absent":"leave"):""}" onclick="setAttendance('${esc(s)}','${st}')">${st}</button>`).join(""):`<span class="chip ${r.status==="Ирсэн"?"on":r.status==="Хоцорсон"?"late":"absent"}">${r.status}</span>`}</div></div>`}).join("")}
+function resetAttendance(){if(!canManage()||!confirm("Өнөөдрийн бүх сурагчийг ирсэн болгох уу?"))return;let d=db();d.attendance[today()]={};STUDENTS.forEach(s=>d.attendance[today()][s]={status:"Ирсэн",min:0,reason:""});save(d);renderAttendance();renderHome()}
+function renderUniform(){let d=db();d.uniform[today()]??={};let list=role==="student"?[user]:STUDENTS;$("uniformContent").innerHTML=list.map((s,i)=>{let u=d.uniform[today()][s]||{};return `<div class="rowitem"><div><div class="person">${role==="student"?"":(i+1)+". "}${esc(s)}</div><div class="muted">Өмд: ${u.pants?"Зөрчилтэй":"Хэвийн"} · Цамц: ${u.shirt?"Зөрчилтэй":"Хэвийн"} · Гутал: ${u.shoes?"Зөрчилтэй":"Хэвийн"}</div></div><div class="actions">${canManage()?["pants","shirt","shoes"].map((k,j)=>`<button class="chip ${(u[k]?"absent":"on")}" onclick="toggleUniform('${esc(s)}','${k}')">${["Өмд","Цамц","Гутал"][j]} ${u[k]?"!":"✓"}</button>`).join(""):`<span class="chip ${u.pants||u.shirt||u.shoes?"absent":"on"}">${u.pants||u.shirt||u.shoes?"Зөрчилтэй":"Хэвийн"}</span>`}</div></div>`}).join("")}
+function toggleUniform(s,k){let d=db();d.uniform[today()]??={};d.uniform[today()][s]??={};d.uniform[today()][s][k]=!d.uniform[today()][s][k];save(d);renderUniform()}
+function renderPhones(){
+ let d=db();d.phones[today()]??={};
+ let list=role==="student"?[user]:STUDENTS;
+ $("phoneContent").innerHTML=list.map((s,i)=>{
+   let p=d.phones[today()][s]||{};
+   let status=p.status||"Хураалгасан";
+   let statusText=status==="Хураалгаагүй"?"Хураалгаагүй":status==="Буцаасан"?"Буцаасан":"Хураалгасан";
+   return `<div class="rowitem">
+     <div>
+       <div class="person">${role==="student"?"":(i+1)+". "}${esc(s)}</div>
+       <div class="muted"><strong>${statusText}</strong>
+       ${p.taken?" · Хураасан: "+p.taken:""}
+       ${p.returned?" · Буцаасан: "+p.returned:""}
+       ${p.reason?" · Шалтгаан: "+esc(p.reason):""}</div>
+     </div>
+     ${canManage()?`<div class="actions">
+       ${status==="Хураалгасан"?`<button class="chip" onclick="phoneAction('${esc(s)}','notTaken')">Хураалгаагүй</button><button class="chip on" onclick="phoneAction('${esc(s)}','return')">Буцаасан</button>`:
+       status==="Хураалгаагүй"?`<button class="chip on" onclick="phoneAction('${esc(s)}','taken')">Хураалгасан</button>`:
+       `<button class="chip" onclick="phoneAction('${esc(s)}','taken')">Дахин хураах</button>`}
+       ${status==="Хураалгаагүй"?`<button class="chip" onclick="phoneAction('${esc(s)}','reason')">Шалтгаан засах</button>`:""}
+     </div>`:""}
+   </div>`;
+ }).join("");
+}
+function clock(){return new Date().toLocaleTimeString("mn-MN",{hour:"2-digit",minute:"2-digit"})}
+function phoneAction(s,a){
+ let d=db();d.phones[today()]??={};d.phones[today()][s]??={};
+ let p=d.phones[today()][s];
+ if(a==="notTaken"){
+   let v=prompt("Яагаад утсаа хураалгаагүй вэ? Шалтгааныг бичнэ үү:");
+   if(v===null)return;
+   if(!v.trim())return alert("Шалтгаан заавал бичнэ үү.");
+   p.status="Хураалгаагүй";p.reason=v.trim();p.taken="";p.returned="";
+ }
+ if(a==="taken"){p.status="Хураалгасан";p.taken=clock();p.returned="";p.reason=""}
+ if(a==="return"){p.status="Буцаасан";p.returned=clock()}
+ if(a==="reason"){
+   let v=prompt("Хураалгаагүй шалтгаан:",p.reason||"");
+   if(v===null)return;
+   if(!v.trim())return alert("Шалтгаан хоосон байж болохгүй.");
+   p.reason=v.trim();
+ }
+ save(d);renderPhones();
+}
+function addForm(type,placeholder,second=false){if(!canManage())return "";return `<div class="formgrid"><div class="field"><label>${placeholder}</label><input id="f-${type}-title" placeholder="${placeholder}"></div>${second?`<div class="field"><label>Дэлгэрэнгүй</label><input id="f-${type}-body" placeholder="Тайлбар / мэдээлэл"></div>`:""}</div><button class="btn small" onclick="addItem('${type}',${second})">＋ Нэмэх</button><div class="notice">Ангийн даргын оруулсан мэдээлэл багшийн баталгаажуулалтаар нийтлэгдэнэ.</div>`}
+function addItem(type,second){let title=$("f-"+type+"-title")?.value.trim(),body=second?$("f-"+type+"-body")?.value.trim():"";if(!title)return alert("Мэдээллээ оруулна уу.");let d=db();d[type].unshift({id:Date.now(),date:today(),title,body,by:user,approved:isTeacher()});save(d);renderPage(type);renderHome()}
+function renderList(type){let map={homework:["Хичээл","Даалгавар"],diary:["Өдрийн тэмдэглэл"],issues:["Асуудал"],events:["Арга хэмжээ"],success:["Амжилт"],clean:["Жижүүр"]},second=type==="homework";$(type+"Form").innerHTML=addForm(type,second?map[type][0]:map[type][0],second);let items=db()[type]||[];if(role==="student")items=items.filter(x=>x.approved);$(type+"Content").innerHTML=items.length?items.map(x=>`<div class="rowitem"><div><div class="person">${esc(x.title)} ${x.approved?"":"<span style='color:#bd851b;font-size:10px'>· Батлуулаагүй</span>"}</div><div class="muted">${esc(x.body||"")} · ${x.date} · ${esc(x.by)}</div></div>${canManage()&&!x.approved&&isTeacher()?`<button class="btn green small" onclick="approveItem('${type}',${x.id})">Батлах</button>`:""}</div>`).join(""):`<div class="empty">Одоогоор бүртгэл алга.</div>`}
+function renderNews(){$("newsForm").innerHTML=addForm("news","Зарлалын гарчиг",true);let items=db().news||[];if(role==="student")items=items.filter(x=>x.approved);$("newsContent").innerHTML=items.length?items.map(x=>`<div class="rowitem"><div><div class="person">${esc(x.title)} ${x.approved?"":"<span style='color:#bd851b;font-size:10px'>· Батлуулах</span>"}</div><div class="muted">${esc(x.body)} · ${x.date} · ${esc(x.by)}</div></div>${isTeacher()&&!x.approved?`<button class="btn green small" onclick="approveItem('news',${x.id})">Батлах</button>`:""}</div>`).join(""):`<div class="empty">Зарлал алга.</div>`}
+function approveItem(type,id){let d=db(),x=d[type].find(a=>a.id===id);if(x){x.approved=true;save(d);renderPage(type);renderApproval()}}
+function renderApproval(){let d=db(),pending=["news","homework","diary","issues","events","success","clean"].flatMap(k=>(d[k]||[]).filter(x=>!x.approved).map(x=>({...x,type:k})));$("approvalContent").innerHTML=pending.length?pending.map(x=>`<div class="rowitem"><div><div class="person">${esc(x.title)}</div><div class="muted">${esc(x.body)} · ${x.date} · ${esc(x.by)}</div></div><button class="btn green small" onclick="approveItem('${x.type}',${x.id})">Батлах</button></div>`).join(""):`<div class="empty">Батлуулах хүсэлт алга.</div>`}
+function renderReport(){let m=$("reportMonth").value||monthNow(),d=db(),list=role==="student"?[user]:STUDENTS;let rows=list.map(s=>{let r={name:s,ir:0,late:0,min:0,abs:0,leave:0,uniform:0,phone:0};Object.keys(d.attendance).filter(k=>k.startsWith(m)).forEach(day=>{let a=d.attendance[day][s];if(a){if(a.status==="Ирсэн")r.ir++;if(a.status==="Хоцорсон"){r.late++;r.min+=a.min||0}if(a.status==="Тасалсан")r.abs++;if(["Чөлөөтэй","Өвчтэй"].includes(a.status))r.leave++}});Object.keys(d.uniform).filter(k=>k.startsWith(m)).forEach(day=>{let u=d.uniform[day][s];if(u&&Object.values(u).some(Boolean))r.uniform++});Object.keys(d.phones).filter(k=>k.startsWith(m)).forEach(day=>{if(d.phones[day][s]?.taken)r.phone++});return r});$("reportContent").innerHTML=`<div class="tablewrap"><table><thead><tr><th>Сурагч</th><th>Ирсэн</th><th>Хоцорсон</th><th>Минут</th><th>Тасалсан</th><th>Чөлөө/өвчтэй</th><th>Хувцасны зөрчил</th><th>Утас хураасан</th></tr></thead><tbody>${rows.map(r=>`<tr>${[r.name,r.ir,r.late,r.min,r.abs,r.leave,r.uniform,r.phone].map(x=>`<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
+function csvDownload(text,name){let a=document.createElement("a");a.href="data:text/csv;charset=utf-8,"+encodeURIComponent("\uFEFF"+text);a.download=name+".csv";a.click()}
+function exportReport(){let m=$("reportMonth").value||monthNow(),d=db(),list=role==="student"?[user]:STUDENTS;let csv="Сурагч,Ирсэн,Хоцорсон,Хоцорсон минут,Тасалсан,Чөлөө/өвчтэй,Хувцасны зөрчил,Утас хураасан\n";list.forEach(s=>{let ir=0,late=0,min=0,abs=0,leave=0,uni=0,ph=0;Object.keys(d.attendance).filter(k=>k.startsWith(m)).forEach(k=>{let a=d.attendance[k][s];if(a){if(a.status==="Ирсэн")ir++;if(a.status==="Хоцорсон"){late++;min+=a.min||0}if(a.status==="Тасалсан")abs++;if(["Чөлөөтэй","Өвчтэй"].includes(a.status))leave++}});Object.keys(d.uniform).filter(k=>k.startsWith(m)).forEach(k=>{let u=d.uniform[k][s];if(u&&Object.values(u).some(Boolean))uni++});Object.keys(d.phones).filter(k=>k.startsWith(m)).forEach(k=>{if(d.phones[k][s]?.taken)ph++});csv+=`"${s}",${ir},${late},${min},${abs},${leave},${uni},${ph}\n`});csvDownload(csv,"8G_tailan_"+m)}
+function canEditSchedule(){return ["leader","teacher","admin"].includes(role)}
+function renderSchedule(){let d=db().schedule,days=["Даваа","Мягмар","Лхагва","Пүрэв","Баасан"],editable=canEditSchedule();$("scheduleEditBtn").classList.toggle("hide",!editable);if(scheduleEditing&&!editable)scheduleEditing=false;if(scheduleEditing){$("scheduleContent").innerHTML=`<div class="panel"><b>⏰ Хичээлийн цаг засах</b>${d.times.map((t,i)=>`<div class="field"><label>${i+1}-р цагийн эхлэх, дуусах цаг</label><input id="st-${i}" value="${esc(t)}" placeholder="11:45–12:25"></div>`).join("")}</div>`+days.map(day=>`<div class="panel"><b>${day}</b>${d.days[day].map((v,i)=>`<div class="field"><label>${i+1}-р цаг</label><input id="sc-${day}-${i}" value="${esc(v)}" placeholder="Хичээлийн нэр"></div>`).join("")}</div>`).join("")+`<button class="btn green" onclick="saveSchedule()">Хадгалах</button><button class="btn soft" onclick="scheduleEditing=false;renderSchedule()">Болих</button>`;return}$("scheduleContent").innerHTML=`<div class="tablewrap"><table><thead><tr><th>Цаг</th>${days.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${d.times.map((t,i)=>`<tr><td><b>${esc(t)}</b></td>${days.map(day=>`<td>${esc(d.days[day][i]||"—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
+function toggleScheduleEdit(){if(!canEditSchedule())return;scheduleEditing=!scheduleEditing;renderSchedule()}
+function saveSchedule(){if(!canEditSchedule())return;let d=db(),days=["Даваа","Мягмар","Лхагва","Пүрэв","Баасан"];d.schedule.times=d.schedule.times.map((t,i)=>$("st-"+i)?.value.trim()||t);days.forEach(day=>d.schedule.days[day].forEach((v,i)=>{let el=$("sc-"+day+"-"+i);if(el)d.schedule.days[day][i]=el.value.trim()}));save(d);scheduleEditing=false;renderSchedule();alert("Хуваарь болон хичээлийн цаг хадгалагдлаа.")}
+function renderAdmin(){$("adminContent").innerHTML=`<div class="rowitem"><div><div class="person">Сурагчдын бүртгэл</div><div class="muted">Нийт ${STUDENTS.length} сурагч</div></div></div><div class="rowitem"><div><div class="person">Хадгалалт</div><div class="muted">Firebase Cloud Firestore · төхөөрөмжүүд хооронд синк</div></div></div><div class="rowitem"><div><div class="person">Нэвтэрсэн хэрэглэгч</div><div class="muted">${esc(window.firebaseCurrentUser?.email||"—")}</div></div></div><div class="notice">Хэрэглэгчийн эрхийг Firestore-ийн users цуглуулгын UID баримтаар тохируулна. Нууц үг HTML файлд хадгалагдахгүй.</div>`}
+function exportBackup(){let blob=new Blob([JSON.stringify(db(),null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="8G_backup.json";a.click();URL.revokeObjectURL(a.href)}
+function clearAllData(){if(!confirm("Бүх бүртгэлийг устгах уу? Энэ үйлдлийг буцаах боломжгүй."))return;localStorage.removeItem("class8g_v2");init();renderAll();alert("Бүртгэлүүдийг цэвэрлэлээ.")}
+$("reportMonth").value=monthNow();
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+import { getFirestore, doc, getDoc, setDoc, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+const firebaseConfig={
+ apiKey:"AIzaSyAHFiR9iO5JLu2DIrmQ-2X0Y6V8YpM31F8",
+ authDomain:"classsystem-9fa0e.firebaseapp.com",
+ projectId:"classsystem-9fa0e",
+ storageBucket:"classsystem-9fa0e.firebasestorage.app",
+ messagingSenderId:"13494058495",
+ appId:"1:13494058495:web:aa9ee2193d937ec14d7bca",
+ measurementId:"G-L4CE6YCS5F"
+};
+let resolveReady;
+window.firebaseReady=new Promise(resolve=>{resolveReady=resolve});
+window.firebaseCurrentUser=null;
+window.firebaseSyncReady=false;
+const app=initializeApp(firebaseConfig),auth=getAuth(app),store=getFirestore(app);
+let stopSync=null;
+let writeQueue=Promise.resolve();
+window.firebaseSignIn=(email,password)=>signInWithEmailAndPassword(auth,email,password);
+window.firebaseSignOut=async()=>{window.firebaseSyncReady=false;if(stopSync)stopSync();stopSync=null;window.firebaseCurrentUser=null;await signOut(auth)};
+window.firebaseGetProfile=async(uid)=>{const snap=await getDoc(doc(store,"users",uid));return snap.exists()?snap.data():null};
+window.firebaseSaveClassData=(data)=>{
+ if(!auth.currentUser) return Promise.reject(new Error("Нэвтрээгүй байна"));
+ const payload={data,updatedAt:serverTimestamp(),updatedBy:auth.currentUser.uid};
+ writeQueue=writeQueue.catch(()=>{}).then(()=>setDoc(doc(store,"classData","main"),payload));
+ return writeQueue;
+};
+window.startClassDataSync=()=>{
+ if(!auth.currentUser)return;
+ window.firebaseCurrentUser=auth.currentUser;
+ window.firebaseSyncReady=false;
+ if(stopSync)stopSync();
+ let firstSnapshot=true;
+ stopSync=onSnapshot(doc(store,"classData","main"),snap=>{
+   if(snap.exists()&&snap.data().data){
+     localStorage.setItem("class8g_v2",JSON.stringify(snap.data().data));
+     window.firebaseSyncReady=true;
+     const sb=$("syncBadge");if(sb){sb.textContent="☁ Бусад төхөөрөмжтэй синк идэвхтэй";sb.style.background="#e6f7f0";sb.style.color="#147d5d"}
+     if(typeof renderAll==="function"&&!$("app").classList.contains("hide"))renderAll();
+   }else if(firstSnapshot){
+     window.firebaseSyncReady=true;
+     const sb=$("syncBadge");if(sb){sb.textContent="☁ Синк идэвхтэй";sb.style.background="#e6f7f0";sb.style.color="#147d5d"}
+     if(["admin","teacher","leader"].includes(role))window.firebaseSaveClassData(db()).catch(err=>{console.error("Анхны өгөгдөл хадгалах алдаа:",err);if(sb){sb.textContent="☁ Хадгалалт амжилтгүй";sb.style.background="#fff0f1";sb.style.color="#bd3d4b"}});
+   }
+   firstSnapshot=false;
+ },err=>{window.firebaseSyncReady=false;console.error("Firestore sync:",err);const sb=$("syncBadge");if(sb){sb.textContent="☁ Синк алдаатай";sb.style.background="#fff0f1";sb.style.color="#bd3d4b"}alert("Онлайн мэдээлэл синк хийхэд алдаа гарлаа. Интернет болон Firestore Rules-ээ шалгана уу.")});
+};
+onAuthStateChanged(auth,user=>{window.firebaseCurrentUser=user});
+resolveReady();
+console.log("Firebase App, Authentication, Firestore бэлэн боллоо.");
+</script>
+</body>
+</html>
